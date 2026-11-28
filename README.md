@@ -25,9 +25,11 @@ faithful to the API for any consumer.
 
 ### 1. Prerequisites
 
-Install [uv](https://docs.astral.sh/uv/), then from the project directory:
+Install [uv](https://docs.astral.sh/uv/), then clone and install:
 
 ```bash
+git clone https://github.com/KhaledYassin/beatport-mcp.git
+cd beatport-mcp
 uv sync
 ```
 
@@ -116,3 +118,10 @@ uv run pytest        # run the test suite
 uv run ruff check .  # lint
 uv run pyright       # type-check
 ```
+
+## License
+
+[MIT](LICENSE). This project began as a fork of
+[larsenweigle/beatport-mcp](https://github.com/larsenweigle/beatport-mcp) by Larsen Weigle —
+thanks for the original scaffold. That upstream code was published without a license, so the
+MIT grant covers this fork's own additions.
